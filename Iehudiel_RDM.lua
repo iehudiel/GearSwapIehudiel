@@ -362,11 +362,19 @@ function init_gear_sets()
     })
 
     sets.precast.WS['Chant du Cygne'] = set_combine(sets.precast.WS, {        
-        body="Ayanmo Corazza +2",
-        hands="Malignance Gloves",        
-        ear1="Sherida Earring",
-        ring1="Begrudging Ring",
-        ring2="Ilabrat Ring",
+        ammo="Coiste Bodhar",
+        head="Nyame Helm",
+        body="Nyame Mail",
+        hands="Malignance Gloves",
+        legs="Nyame Flanchard",
+        feet="Leth. Houseaux +3",
+        neck="Anu Torque",
+        waist="Sailfi Belt +1",
+        left_ear="Sherida Earring",
+        right_ear="Mache Earring +1",
+        left_ring="Hetairoi Ring",
+        right_ring="Ilabrat Ring",
+        back={ name="Sucellos's Cape", augments={'STR+20','Accuracy+20 Attack+20','STR+5','Weapon skill damage +10%','Damage taken-5%',}},
         })
 
     sets.precast.WS['Chant du Cygne'].Acc = set_combine(sets.precast.WS['Chant du Cygne'], {
@@ -427,17 +435,17 @@ function init_gear_sets()
     sets.precast.WS['Seraph Blade'] = set_combine(sets.precast.WS['Sanguine Blade'], {
         ammo="Pemphredo Tathlum",
         head="Bunzi's Hat",
-        body={ name="Nyame Mail", augments={'Path: B',}},
+        body="Lethargy Sayon +3",
         hands="Leth. Ganth. +3",
-        legs={ name="Nyame Flanchard", augments={'Path: B',}},
+        legs="Nyame Flanchard",
         feet="Leth. Houseaux +3",
         neck="Sibyl Scarf",
         waist="Carrier's Sash",
         left_ear="Regal Earring",
-        right_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
+        right_ear="Malignance Earring",
         left_ring="Karieyh Ring",
         right_ring="Epaminondas's Ring",
-        back={ name="Sucellos's Cape", augments={'INT+12','Mag. Acc+5 /Mag. Dmg.+5','Magic Damage +2','"Fast Cast"+10','Spell interruption rate down-6%',}},
+        back="Murky Mantle",
     })
 
     sets.precast.WS['Aeolian Edge'] = set_combine(sets.precast.WS['Seraph Dlade'], {
@@ -550,7 +558,7 @@ function init_gear_sets()
 		waist="Cascade Belt",
 		left_ear="Halasz Earring",
 		right_ear="Etiolation Earring",
-		left_ring="Defending Ring",
+		left_ring="Murky Ring",
 		right_ring="Gelatinous Ring +1",
 		back={ name="Sucellos's Cape", augments={'INT+12','Mag. Acc+5 /Mag. Dmg.+5','Magic Damage +2','"Fast Cast"+10','Spell interruption rate down-6%',}},
     }
@@ -561,14 +569,14 @@ function init_gear_sets()
         ammo="Staunch Tathlum",
         head={ name="Telchine Cap", augments={'Enh. Mag. eff. dur. +9',}},
         body={ name="Viti. Tabard +3", augments={'Enhances "Chainspell" effect',}},
-        hands="Atrophy Gloves +2",
+        hands="Atrophy Gloves +3",
         legs={ name="Telchine Braconi", augments={'Mag. Acc.+22','"Cure" spellcasting time -3%','Enh. Mag. eff. dur. +9',}},
         feet="Leth. Houseaux +3",
         neck={ name="Dls. Torque +2", augments={'Path: A',}},
         waist="Embla Sash",
         left_ear="Malignance Earring",
         right_ear={ name="Leth. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+11','Mag. Acc.+11','"Dbl.Atk."+3',}},
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring={ name="Gelatinous Ring +1", augments={'Path: A',}},
         back={ name="Ghostfyre Cape", augments={'Enfb.mag. skill +7','Enh. Mag. eff. dur. +16',}},
     }
@@ -579,7 +587,7 @@ function init_gear_sets()
         ammo="Staunch Tathlum",
         head="Befouled Crown",
         body={ name="Viti. Tabard +3", augments={'Enhances "Chainspell" effect',}},
-        hands="Atrophy Gloves +2",
+        hands="Atrophy Gloves +3",
         legs={ name="Carmine Cuisses +1", augments={'Accuracy+20','Attack+12','"Dual Wield"+6',}},
         feet="Leth. Houseaux +3",
         neck="Enhancing Torque",
@@ -607,14 +615,14 @@ function init_gear_sets()
         ammo="Pemphredo Tathlum",
         head="Befouled Crown",
         body="Atrophy Tabard +3",
-        hands="Atrophy Gloves +2",
+        hands="Atrophy Gloves +3",
         legs="Leth. Fuseau +3",
         feet="Leth. Houseaux +3",
         neck={ name="Dls. Torque +2", augments={'Path: A',}},
         waist="Gishdubar Sash",
         left_ear="Malignance Earring",
         right_ear={ name="Leth. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+11','Mag. Acc.+11','"Dbl.Atk."+3',}},
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring={ name="Gelatinous Ring +1", augments={'Path: A',}},
         back={ name="Ghostfyre Cape", augments={'Enfb.mag. skill +7','Enh. Mag. eff. dur. +16',}},
     }
@@ -800,7 +808,7 @@ function init_gear_sets()
         right_ear="Regal Earring",
         left_ring="Mujin Band",
         right_ring="Metamorph Ring",
-        back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+5','"Store TP"+10','Damage taken-5%',}},
+        back="Murky Mantle",
         }
 
     sets.midcast['Elemental Magic'].Seidr = set_combine(sets.midcast['Elemental Magic'], {
@@ -831,7 +839,7 @@ function init_gear_sets()
 		ammo="Staunch Tathlum",
 		head="Befouled Crown",
 		body="Lethargy Sayon +3",
-		hands="Atrophy Gloves +2",
+		hands="Atrophy Gloves +3",
 		legs="Leth. Fuseau +3",
 		feet="Leth. Houseaux +3",
 		neck={ name="Dls. Torque +2", augments={'Path: A',}},
@@ -879,7 +887,7 @@ function init_gear_sets()
 		waist="Fucho-no-Obi",
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
         right_ear="Etiolation Earring",
-		left_ring="Defending Ring",
+		left_ring="Murky Ring",
 		right_ring="Gelatinous Ring +1",
 		back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+5','"Store TP"+10','Damage taken-5%',}},
     }
@@ -913,7 +921,7 @@ function init_gear_sets()
         waist="Flume Belt +1",
         left_ear="Etiolation Earring",
         right_ear={ name="Leth. Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+11','Mag. Acc.+11','"Dbl.Atk."+3',}},
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring={ name="Gelatinous Ring +1", augments={'Path: A',}},
         back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+5','"Store TP"+10','Damage taken-5%',}},
     })
@@ -943,7 +951,7 @@ function init_gear_sets()
         waist="Carrier's Sash",
         left_ear="Regal Earring",
         right_ear="Malignance Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Mujin Band",
         back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+5','"Store TP"+10','Damage taken-5%',}},
         }
@@ -959,7 +967,7 @@ function init_gear_sets()
         waist="Carrier's Sash",
         left_ear="Etiolation Earring",
         right_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Gelatinous Ring +1",
         back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+5','"Store TP"+10','Damage taken-5%',}},
     }
@@ -1070,7 +1078,7 @@ function init_gear_sets()
 		legs="Jhakri Slops +2",
 		feet="Nyame Sollerets",
        neck="Loricate Torque +1", --6/6
-       ring2="Defending Ring", --10/10
+       ring2="Murky Ring", --10/10
        }
 
     sets.engaged.DT = set_combine(sets.engaged, sets.engaged.Hybrid)

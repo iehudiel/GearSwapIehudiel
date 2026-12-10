@@ -354,17 +354,17 @@ function init_gear_sets()
     sets.precast.JA['Convergence'] = {head="Luh. Keffiyeh +3"}
     sets.precast.JA['Enchainment'] = {body="Luhlaza Jubbah +3"}
 
-    sets.precast.FC = {
+    sets.precast.FC = {    
         ammo="Staunch Tathlum",
         head={ name="Carmine Mask", augments={'Accuracy+15','Mag. Acc.+10','"Fast Cast"+3',}},
-        body={ name="Luhlaza Jubbah +1", augments={'Enhances "Enchainment" effect',}},
+        body="Luhlaza Jubbah +1",
         hands={ name="Leyline Gloves", augments={'Accuracy+14','Mag. Acc.+13','"Mag.Atk.Bns."+13','"Fast Cast"+2',}},
         legs={ name="Lengo Pants", augments={'INT+10','Mag. Acc.+15','"Mag.Atk.Bns."+15','"Refresh"+1',}},
         feet="Gleti's Boots",
-        neck={ name="Loricate Torque +1", augments={'Path: A',}},
+        neck="Loricate Torque +1",
         waist="Witful Belt",
         left_ear="Loquac. Earring",
-        right_ear="Friomisi Earring",
+        right_ear="Etiolation Earring",
         left_ring="Kishar Ring",
         right_ring="Rahab Ring",
         back="Perimede Cape",
@@ -388,13 +388,13 @@ function init_gear_sets()
     sets.precast.WS = {
         ammo="Oshasha's Treatise",
         head="Hashishin Kavuk +2",
-        body={ name="Nyame Mail", augments={'Path: B',}},
-        hands={ name="Nyame Gauntlets", augments={'Path: B',}},
-        legs={ name="Nyame Flanchard", augments={'Path: B',}},
-        feet={ name="Nyame Sollerets", augments={'Path: B',}},
+        body="Nyame Mail",
+        hands="Nyame Gauntlets",
+        legs="Nyame Flanchard",
+        feet="Nyame Sollerets",
         neck="Rep. Plat. Medal",
-        waist={ name="Sailfi Belt +1", augments={'Path: A',}},
-        left_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
+        waist="Sulla Belt",
+        left_ear="Moonshade Earring",
         right_ear="Ishvara Earring",
         left_ring="Karieyh Ring",
         right_ring="Epaminondas's Ring",
@@ -509,7 +509,7 @@ function init_gear_sets()
         waist="Rumination Sash",
         left_ear="Halasz Earring",
         right_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Evanescence Ring",
         back="Solemnity Cape",
         }
@@ -602,12 +602,12 @@ function init_gear_sets()
         legs="Hashishin Tayt +2",
         feet="Hashi. Basmak +2",
         neck="Sibyl Scarf",
-        waist="Eschan Stone",
+        waist="Carrier's Sash",
         left_ear="Friomisi Earring",
         right_ear="Regal Earring",
         left_ring="Jhakri Ring",
         right_ring="Metamorph Ring",
-        back={ name="Cornflower Cape", augments={'MP+24','DEX+3','Blue Magic skill +9',}},
+        back="Murky Mantle",
         }
 
     sets.midcast['Blue Magic'].Magical.Resistant = set_combine(sets.midcast['Blue Magic'].Magical, {
@@ -806,18 +806,18 @@ function init_gear_sets()
 
     sets.idle = {        
         ammo="Staunch Tathlum",
-        head={ name="Nyame Helm", augments={'Path: B',}},
+        head="Nyame Helm",
         body="Hashishin Mintan +2",
-        hands={ name="Nyame Gauntlets", augments={'Path: B',}},
-        legs={ name="Nyame Flanchard", augments={'Path: B',}},
-        feet={ name="Nyame Sollerets", augments={'Path: B',}},
-        neck="Bathy Choker +1",
+        hands="Nyame Gauntlets",
+        legs="Nyame Flanchard",
+        feet="Nyame Sollerets",
+        neck="Null Loop",
         waist="Carrier's Sash",
         left_ear="Etiolation Earring",
         right_ear="Ethereal Earring",
         left_ring="Stikini Ring +1",
         right_ring="Stikini Ring +1",
-        back="Solemnity Cape",
+        back={ name="Rosmerta's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Damage taken-5%',}},
         }
 
     sets.idle.DT = set_combine(sets.idle, {        
@@ -839,7 +839,7 @@ function init_gear_sets()
     sets.idle.Eva = set_combine(sets.idle.DT, {
         neck="Bathy Choker +1",
         ear2="Infused Earring",
-        ring2="Defending Ring", --10/10
+        ring2="Murky Ring", --10/10
         back=gear.BLU_FC_Cape,
         waist="Kasiri Belt",
         })
@@ -1039,7 +1039,7 @@ function init_gear_sets()
         hands="Malignance Gloves", --5/5
         legs="Malignance Tights", --7/7
         --feet="Malignance Boots", --4/4
-        ring2="Defending Ring", --10/10
+        ring2="Murky Ring", --10/10
         }
 
     sets.engaged.DT = set_combine(sets.engaged, sets.engaged.Hybrid)
@@ -1106,7 +1106,7 @@ function init_gear_sets()
         left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
         right_ear="Etiolation Earring",
         left_ring="Gurebu's Ring",
-        right_ring="Defending Ring",
+        right_ring="Murky Ring",
         back="Solemnity Cape",
     }
     --sets.Learning = {hands="Assim. Bazu. +1"}

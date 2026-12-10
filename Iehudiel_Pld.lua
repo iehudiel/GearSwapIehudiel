@@ -160,7 +160,7 @@ function init_gear_sets()
 		hands={ name="Sakpata's Gauntlets", augments={'Path: A',}},
 		--legs={ name="Souv. Diechlings +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 		legs="Chev. Cuisses +3",
-		feet="Rev. Leggings +3",
+		feet="Rev. Leggings +4",
 		neck={ name="Unmoving Collar +1", augments={'Path: A',}},
 		waist="Plat. Mog. Belt",
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
@@ -179,7 +179,7 @@ function init_gear_sets()
 		hands={ name="Sakpata's Gauntlets", augments={'Path: A',}},
 		--legs={ name="Souv. Diechlings +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 		legs="Chev. Cuisses +3",
-    	feet="Rev. Leggings +3",
+    	feet="Rev. Leggings +4+",
 		neck="Diemer Gorget",
 		waist="Plat. Mog. Belt",
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
@@ -225,7 +225,7 @@ function init_gear_sets()
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
 		right_ear={ name="Chev. Earring", augments={'System: 1 ID: 1676 Val: 0','Accuracy+10','Mag. Acc.+10',}},
 		left_ring="Gurebu's Ring",
-		right_ring="Defending Ring",
+		right_ring="Murky Ring",
 		back={ name="Rudianos's Mantle", augments={'HP+60','Accuracy+20 Attack+20','VIT+10','Enmity+10','Damage taken-5%',}},
 	}
 		--not relevant unless your idleset uses a body that does not have DT or MDT
@@ -299,7 +299,7 @@ function init_gear_sets()
     	left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
     	right_ear={ name="Chev. Earring", augments={'System: 1 ID: 1676 Val: 0','Accuracy+10','Mag. Acc.+10',}},
     	left_ring="Moonlight Ring",
-		right_ring="Defending Ring",
+		right_ring="Murky Ring",
 		back={ name="Rudianos's Mantle", augments={'HP+60','Accuracy+20 Attack+20','VIT+10','Enmity+10','Damage taken-5%',}},
 	}
 		
@@ -598,7 +598,7 @@ function init_gear_sets()
 	sets.precast.JA['Chivalry'] = {
 		hands={ name="Cab. Gauntlets +2", augments={'Enhances "Chivalry" effect',}},
 	}
-	sets.precast.JA['Holy Circle'] = set_combine(sets.Enmity, {feet="Rev. Leggings +3",})
+	sets.precast.JA['Holy Circle'] = set_combine(sets.Enmity, {feet="Rev. Leggings +4",})
     sets.precast.JA['Sentinel'] = set_combine(sets.Enmity, {feet="Caballarius Leggings"})
     sets.precast.JA['Rampart'] = set_combine(sets.Enmity, {head="Caballarius Coronet"})
     sets.precast.JA['Fealty'] = set_combine(sets.Enmity, {body={ name="Cab. Surcoat +3", augments={'Enhances "Fealty" effect',}}})
@@ -645,7 +645,7 @@ function init_gear_sets()
 		left_ear="Etiolation Earring",
 		right_ear="Halasz Earring",
 		left_ring="Kishar Ring",
-		right_ring="Defending Ring",
+		right_ring="Murky Ring",
 		back={ name="Rudianos's Mantle", augments={'VIT+12','Accuracy+9 Attack+9','STR+5','"Fast Cast"+10','Damage taken-2%',}},
 	}
 		
@@ -674,7 +674,7 @@ function init_gear_sets()
 		body="Adamantite Armor",
 		hands={ name="Souv. Handsch. +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 		legs="Chev. Cuisses +3",
-		feet="Rev. Leggings +3",
+		feet="Rev. Leggings +4",
 		neck="Enhancing Torque",
 		waist="Cascade Belt",
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
@@ -701,7 +701,7 @@ function init_gear_sets()
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
 		right_ear={ name="Chev. Earring", augments={'System: 1 ID: 1676 Val: 0','Accuracy+10','Mag. Acc.+10',}},
 		left_ring="Stikini Ring +1",
-		right_ring="Defending Ring",
+		right_ring="Murky Ring",
 		back={ name="Weard Mantle", augments={'VIT+4','DEX+2','Enmity+3','Phalanx +5',}},
 	}
     
@@ -723,7 +723,7 @@ function init_gear_sets()
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
 		right_ear="Halasz Earring",
 		left_ring="Stikini Ring +1",
-		right_ring="Defending Ring",
+		right_ring="Murky Ring",
 		back={ name="Weard Mantle", augments={'VIT+4','DEX+2','Enmity+3','Phalanx +5',}},
 	}
 	
@@ -739,7 +739,7 @@ function init_gear_sets()
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
 		right_ear="Halasz Earring",
 		left_ring="Moonlight Ring",
-		right_ring="Defending Ring",
+		right_ring="Murky Ring",
 		back={ name="Rudianos's Mantle", augments={'HP+60','Accuracy+20 Attack+20','VIT+10','Enmity+10','Damage taken-5%',}},
 	}
 	--This set is called for Reprisal and Cocoon
@@ -751,7 +751,7 @@ function init_gear_sets()
 		body="Adamantite Armor",
 		hands={ name="Souv. Handsch. +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 		legs="Sakpata's Cuisses",
-		feet="Rev. Leggings +3",
+		feet="Rev. Leggings +4",
 		neck="Sacro Gorget",
 		waist="Plat. Mog. Belt",
 		left_ear="Etiolation Earring",
@@ -785,7 +785,7 @@ function init_gear_sets()
 		body="Adamantite Armor",
 		hands={ name="Souv. Handsch. +1", augments={'HP+105','Enmity+9','Potency of "Cure" effect received +15%',}},
 		legs="Sakpata's Cuisses",
-		feet="Rev. Leggings +3",
+		feet="Rev. Leggings +4",
 		neck={ name="Unmoving Collar +1", augments={'Path: A',}},
 		waist="Plat. Mog. Belt",
 		left_ear="Etiolation Earring",

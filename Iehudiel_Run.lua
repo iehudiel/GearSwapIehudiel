@@ -312,7 +312,7 @@ function init_gear_sets()
         waist="Audumbla Sash",
         left_ear="Odnowa Earring +1",
         right_ear="Etiolation Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonbeam Ring",
         back={ name="Ogma's Cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Parrying rate+5%',}},
     }
@@ -344,7 +344,7 @@ function init_gear_sets()
         left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
         right_ear="Genmei Earring",
         left_ring="Stikini Ring +1",
-        right_ring="Defending Ring",
+        right_ring="Murky Ring",
         back={ name="Ogma's Cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Parrying rate+5%',}},
     }
 
@@ -360,7 +360,7 @@ function init_gear_sets()
         left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
         right_ear="Genmei Earring",
         left_ring="Stikini Ring +1",
-        right_ring="Defending Ring",
+        right_ring="Murky Ring",
         back={ name="Ogma's Cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Parrying rate+5%',}},
     }
     sets.midcast['Stoneskin'] = {
@@ -374,7 +374,7 @@ function init_gear_sets()
         waist="Audumbla Sash",
         left_ear="Odnowa Earring +1",
         right_ear="Etiolation Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonbeam Ring",
         back={ name="Ogma's Cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Parrying rate+5%',}},
     }
@@ -498,7 +498,7 @@ function init_gear_sets()
         waist="Plat. Mog. Belt",
         left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
         right_ear={ name="Erilaz Earring", augments={'System: 1 ID: 1676 Val: 0','Accuracy+6','Mag. Acc.+6',}},
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonlight Ring",
         back={ name="Ogma's Cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Parrying rate+5%',}},
     }
@@ -533,7 +533,7 @@ function init_gear_sets()
         waist="Plat. Mog. Belt",
         left_ear="Odnowa Earring +1",
         right_ear="Etiolation Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonlight Ring",
         back={ name="Ogma's Cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Parrying rate+5%',}},
     }
@@ -550,7 +550,7 @@ function init_gear_sets()
         waist="Kentarch Belt +1",
         left_ear="Telos Earring",
         right_ear="Sherida Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonlight Ring",
         back={ name="Ogma's cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Evasion+10','Enmity+10','Phys. dmg. taken-10%',}},
     }
@@ -596,7 +596,7 @@ function init_gear_sets()
         waist="Plat. Mog. Belt",
         left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
         right_ear="Tuisto Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonlight Ring",
         back={ name="Ogma's Cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Parrying rate+5%',}},
     }

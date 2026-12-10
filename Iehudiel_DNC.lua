@@ -151,43 +151,50 @@ function init_gear_sets()
      
     sets.precast.Waltz = {
         ammo="Yamarang",
-        head={ name="Horos Tiara +2", augments={'Enhances "Trance" effect',}},
+        head="Horos Tiara +2",
         body="Maxixi Casaque +1",
         hands="Gleti's Gauntlets",
         legs="Dashing Subligar",
-        feet="Maxixi Toe Shoes +1",
+        feet="Macu. Toe Sh. +2",
         neck={ name="Etoile Gorget +1", augments={'Path: A',}},
         waist="Aristo Belt",
-        left_ear="Telos Earring",
+        left_ear="Sjofn Earring",
         right_ear="Handler's Earring +1",
         left_ring="Defending Ring",
-        right_ring="Petrov Ring",
+        right_ring="Murky Ring",
         back={ name="Toetapper Mantle", augments={'"Store TP"+1','"Dual Wield"+3','"Rev. Flourish"+26',}},
         } --50%
  
     sets.precast.WaltzSelf = {
         ammo="Yamarang",
-        head={ name="Horos Tiara +2", augments={'Enhances "Trance" effect',}},
+        head="Horos Tiara +2",
         body="Maxixi Casaque +1",
         hands="Gleti's Gauntlets",
         legs="Dashing Subligar",
-        feet="Maxixi Toe Shoes +1",
+        feet="Macu. Toe Sh. +2",
         neck={ name="Etoile Gorget +1", augments={'Path: A',}},
         waist="Aristo Belt",
-        left_ear="Sherida Earring",
+        left_ear="Sjofn Earring",
         right_ear="Handler's Earring +1",
         left_ring="Defending Ring",
-        right_ring="Petrov Ring",
+        right_ring="Murky Ring",
         back={ name="Toetapper Mantle", augments={'"Store TP"+1','"Dual Wield"+3','"Rev. Flourish"+26',}},
         } --70/20R
      
     sets.precast.Samba = {
-        head="Maculele Tiara +2",
+        ammo="Crepuscular Pebble",
+        head="Maculele Tiara +3",
         body="Macu. Casaque +2",
         hands="Macu. Bangles +2",
         legs="Maculele Tights +2",
         feet="Macu. Toe Sh. +2",
-        back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Mag. Evasion+15',}},
+        neck="Null Loop",
+        waist="Plat. Mog. Belt",
+        left_ear="Alabaster Earring",
+        right_ear="Odnowa Earring +1",
+        left_ring="Defending Ring",
+        right_ring="Murky Ring",
+        back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Attack+10','Weapon skill damage +10%','Phys. dmg. taken-6%',}},
     }
     sets.precast.Jig = {
         ammo="Staunch Tathlum",
@@ -209,7 +216,7 @@ function init_gear_sets()
         ammo="Yamarang",
         head="Maculele Tiara +3",
         body="Malignance Tabard",
-        hands="Maxixi Bangles +2",
+        hands="Maxixi Bangles +3",
         legs="Meg. Chausses +2",
         feet={ name="Horos T. Shoes +3", augments={'Enhances "Closed Position" effect',}},
         neck="Clotharius Torque",
@@ -431,7 +438,7 @@ function init_gear_sets()
         hands="Maxixi Bangles +3",
         legs="Horos Tights +3",
         feet="Horos Toe Shoes +3",
-        neck="Etoile Gorget +2",
+        neck="Etoile Gorget +1",
         waist="Grunfeld Rope",
         left_ear="Moonshade Earring",
         right_ear="Sherida Earring",
@@ -476,12 +483,12 @@ function init_gear_sets()
      
     --------------------------------------- Accuracy Mode ------------------------------------------
  
-    sets.precast.WS.Acc = set_combine(sets.precast.WS, {ammo="Yamarang",neck="Etoile Gorget +2"})
-    sets.precast.WS['Exenterator'].Acc = set_combine(sets.precast.WS['Exenterator'], {ammo="Yamarang",neck="Etoile Gorget +2"}) 
-    sets.precast.WS['Pyrrhic Kleos'].Acc = set_combine(sets.precast.WS['Pyrrhic Kleos'], {ammo="Yamarang",neck="Etoile Gorget +2"}) 
-    sets.precast.WS['Evisceration'].Acc = set_combine(sets.precast.WS['Evisceration'], {ammo="Yamarang",neck="Etoile Gorget +2"})
-    sets.precast.WS['Shark Bite'].Acc = set_combine(sets.precast.WS['Shark Bite'], {ammo="Yamarang",neck="Etoile Gorget +2",waist="Fotia Belt"})    
-    sets.precast.WS['Rudra\'s Storm'].Acc = set_combine(sets.precast.WS['Rudra\'s Storm'], {ammo="Yamarang",neck="Etoile Gorget +2",waist="Fotia Belt"})
+    sets.precast.WS.Acc = set_combine(sets.precast.WS, {ammo="Yamarang",neck="Etoile Gorget +1"})
+    sets.precast.WS['Exenterator'].Acc = set_combine(sets.precast.WS['Exenterator'], {ammo="Yamarang",neck="Etoile Gorget +1"}) 
+    sets.precast.WS['Pyrrhic Kleos'].Acc = set_combine(sets.precast.WS['Pyrrhic Kleos'], {ammo="Yamarang",neck="Etoile Gorget +1"}) 
+    sets.precast.WS['Evisceration'].Acc = set_combine(sets.precast.WS['Evisceration'], {ammo="Yamarang",neck="Etoile Gorget +1"})
+    sets.precast.WS['Shark Bite'].Acc = set_combine(sets.precast.WS['Shark Bite'], {ammo="Yamarang",neck="Etoile Gorget +1",waist="Fotia Belt"})    
+    sets.precast.WS['Rudra\'s Storm'].Acc = set_combine(sets.precast.WS['Rudra\'s Storm'], {ammo="Yamarang",neck="Etoile Gorget +1",waist="Fotia Belt"})
  
     ------------------------------------------------------------------------------------------------
     ---------------------------------------- Midcast Sets ------------------------------------------
@@ -502,11 +509,11 @@ function init_gear_sets()
         hands="Malignance Gloves",
         legs="Gleti's Breeches",
         feet="Macu. Toe Sh. +2",
-        neck={ name="Loricate Torque +1", augments={'Path: A',}},
+        neck="Null Loop",
         waist="Plat. Mog. Belt",
         left_ear="Telos Earring",
-        right_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
-        left_ring="Defending Ring",
+        right_ear="Odnowa Earring +1",
+        left_ring="Murky Ring",
         right_ring="Karieyh Ring",
         back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Attack+10','Weapon skill damage +10%','Phys. dmg. taken-6%',}},
         } --33DT 17PDT =50% Physical, 50% Magical with Shell V
@@ -518,11 +525,11 @@ function init_gear_sets()
         hands="Malignance Gloves",
         legs="Gleti's Breeches",
         feet="Macu. Toe Sh. +2",
-        neck={ name="Loricate Torque +1", augments={'Path: A',}},
+        neck="Null Loop",
         waist="Flume Belt +1",
         left_ear="Telos Earring",
         right_ear="Sherida Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Epaminondas's Ring",
         back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Attack+10','Weapon skill damage +10%','Phys. dmg. taken-6%',}},
         }
@@ -533,6 +540,19 @@ function init_gear_sets()
 -- This is a Set that would only be used when you are NOT Dual Wielding.  Most likely Airy Buckler Builds with Fencer as War Sub.
 -- There are no haste parameters set for this build, because you wouldn't be juggling DW gear, you would always use the same gear, other than Damage Taken and Accuracy sets which ARE included below.
     sets.engaged = {
+        ammo="Coiste Bodhar",
+        head={ name="Adhemar Bonnet +1", augments={'STR+12','DEX+12','Attack+20',}},
+        body="Malignance Tabard",
+        hands="Malignance Gloves",
+        legs="Malignance Tights",
+        feet="Macu. Toe Sh. +2",
+        neck={ name="Etoile Gorget +1", augments={'Path: A',}},
+        waist="Kentarch Belt +1",
+        left_ear="Telos Earring",
+        right_ear="Sherida Earring",
+        left_ring="Ilabrat Ring",
+        right_ring="Rajas Ring",
+        back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Mag. Evasion+15',}},
         }
  
     ------------------------------------------------------------------------------------------------
@@ -677,7 +697,7 @@ function init_gear_sets()
         waist="Cornelia's Belt",
         left_ear="Telos Earring",
         right_ear="Sherida Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonlight Ring",
         back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Mag. Evasion+15',}},
         } --23% --Horos Body 6%
@@ -692,7 +712,7 @@ function init_gear_sets()
         waist="Cornelia's Belt",
         left_ear="Telos Earring",
         right_ear="Sherida Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonlight Ring",
         back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Mag. Evasion+15',}},
         } --39%
@@ -707,7 +727,7 @@ function init_gear_sets()
         waist="Cornelia's Belt",
         left_ear="Telos Earring",
         right_ear="Sherida Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonlight Ring",
         back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Mag. Evasion+15',}},
         } --47% --M.Body+3 = 50 Or Aug Odnowa
@@ -722,7 +742,7 @@ function init_gear_sets()
         waist="Cornelia's Belt",
         left_ear="Telos Earring",
         right_ear="Sherida Earring",
-        left_ring="Defending Ring",
+        left_ring="Murky Ring",
         right_ring="Moonlight Ring",
         back={ name="Senuna's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Mag. Evasion+15',}},
     } --51
@@ -874,7 +894,7 @@ function init_gear_sets()
     sets.CP = {back="Mecisto. Mantle"}
     sets.MP = {Ear2="Ethereal Earring",Waist="Flume Belt +1",}
     sets.Neck = {neck="Uggalepih Necklace",}
-    sets.Dynamis = {Neck="Etoile Gorget +2",feet="Malignance Boots",}
+    sets.Dynamis = {Neck="Etoile Gorget +1",feet="Malignance Boots",}
     sets.TH = {main="Taming Sari",head="White Rarab Cap +1",feet={ name="Herculean Boots", augments={'"Mag.Atk.Bns."+23','MND+5','"Treasure Hunter"+1','Mag. Acc.+17 "Mag.Atk.Bns."+17',}},sub="Taming Sari",}
 end
  

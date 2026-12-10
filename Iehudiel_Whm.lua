@@ -70,7 +70,7 @@ function get_sets()
 		left_ear={ name="Odnowa Earring +1", augments={'Path: A',}},
 		right_ear="Etiolation Earring",
 		left_ring="Gurebu's Ring",
-		right_ring="Defending Ring",
+		right_ring="Murky Ring",
 		back="Solemnity Cape",
 	}
 	sets.Resting = {
@@ -109,7 +109,7 @@ function get_sets()
 		waist="Carrier's Sash",
 		left_ear="Ethereal Earring",
 		right_ear={ name="Ebers Earring +1", augments={'System: 1 ID: 1676 Val: 0','Accuracy+11','Mag. Acc.+11','Damage taken-3%',}},
-		left_ring="Defending Ring",
+		left_ring="Murky Ring",
 		right_ring="Stikini Ring +1",
 		back="Solemnity Cape",
 	}

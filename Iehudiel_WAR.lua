@@ -63,7 +63,7 @@ function init_gear_sets()
     -- Precast sets to enhance JAs
     
     sets.precast.JA.Berserk = {
-            --sub="Diamond Aspis",
+            sub="Diamond Aspis",
             body="Pumm. Lorica +2",
             --feet="Agoge Calligae +3",
             back={ name="Cichol's Mantle", augments={'STR+10','Accuracy+10 Attack+10','"Store TP"+5','System: 1 ID: 640 Val: 0',}},
@@ -71,20 +71,20 @@ function init_gear_sets()
     
     
     sets.precast.JA.Aggressor = {
-        --sub="Diamond Aspis",
+        sub="Diamond Aspis",
         --head="Pumm. Mask", 
         --body="Agoge lorica +3"
     }
 
     
     sets.precast.JA.Warcry = {
-        --sub="Diamond Aspis",
+        sub="Diamond Aspis",
         head={ name="Agoge Mask +3", augments={'Enhances "Warcry" effect',}},
     }
     
     
     sets.precast.JA.Retaliation = {
-        --sub="Diamond Aspis",
+        sub="Diamond Aspis",
         --hands="Pumm. Mufflers +1", 
         --feet="Ravager's Calligae +2"
     }
@@ -97,7 +97,7 @@ function init_gear_sets()
     }
     
     sets.precast.JA['Restraint'] = {
-        --sub="Diamond Aspis",
+        sub="Diamond Aspis",
         hands="Boii Mufflers +3",
     }
     
@@ -176,8 +176,43 @@ function init_gear_sets()
         back={ name="Cichol's Mantle", augments={'STR+10','Accuracy+10 Attack+10','"Store TP"+5','System: 1 ID: 640 Val: 0',}}
     }
 			
+    -- sets.precast.WS['Upheaval'] = {
+    --     sub="Utu Grip",
+    --     ammo="Knobkierrie",
+    --     head={ name="Agoge Mask +3", augments={'Enhances "Savagery" effect',}},
+    --     body={ name="Nyame Mail", augments={'Path: B',}},
+    --     hands="Boii Mufflers +3",
+    --     legs={ name="Nyame Flanchard", augments={'Path: B',}},
+    --     feet={ name="Nyame Sollerets", augments={'Path: B',}},
+    --     neck={ name="War. Beads +2", augments={'Path: A',}},
+    --     waist={ name="Sailfi Belt +1", augments={'Path: A',}},
+    --     left_ear="Thrud Earring",
+    --     right_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
+    --     left_ring="Regal Ring",
+    --     right_ring="Niqmaddu Ring",
+    --     back={ name="Cichol's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}},
+    -- }
+
     sets.precast.WS['Upheaval'] = {
-        sub="Utu Grip",
+        ammo="Knobkierrie",
+        head="Boii Mask +2",
+        body="Sakpata's Plate",
+        hands="Sakpata's Gauntlets",
+        legs="Pumm. Cuisses +3",
+        feet="Pumm. Calligae +4",
+        neck={ name="War. Beads +2", augments={'Path: A',}},
+        waist="Sailfi Belt +1",
+        left_ear="Thrud Earring",
+        right_ear="Moonshade Earring",
+        left_ring="Hetairoi Ring",
+        right_ring="Niqmaddu Ring",
+        back={ name="Cichol's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}},
+     }
+
+	
+    
+
+    sets.precast.WS["Ukko's Fury"] = {
         ammo="Knobkierrie",
         head={ name="Agoge Mask +3", augments={'Enhances "Savagery" effect',}},
         body={ name="Nyame Mail", augments={'Path: B',}},
@@ -186,28 +221,11 @@ function init_gear_sets()
         feet={ name="Nyame Sollerets", augments={'Path: B',}},
         neck={ name="War. Beads +2", augments={'Path: A',}},
         waist={ name="Sailfi Belt +1", augments={'Path: A',}},
-        left_ear="Thrud Earring",
-        right_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
-        left_ring="Regal Ring",
+        left_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
+        right_ear="Thrud Earring",
+        left_ring="Epaminondas's Ring",
         right_ring="Niqmaddu Ring",
         back={ name="Cichol's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}},
-    }
-	
-    sets.precast.WS["Ukko's Fury"] = {
-        sub="Utu Grip",
-        ammo="Yetshila +1",
-        head="Boii Mask +2",
-        body="Hjarrandi Breast.",
-        hands="Flam. Manopolas +2",
-        legs={ name="Nyame Flanchard", augments={'Path: B',}},
-        feet={ name="Nyame Sollerets", augments={'Path: B',}},
-        neck={ name="War. Beads +2", augments={'Path: A',}},
-        waist={ name="Sailfi Belt +1", augments={'Path: A',}},
-        left_ear={ name="Moonshade Earring", augments={'Attack+4','TP Bonus +250',}},
-        right_ear={ name="Boii Earring", augments={'System: 1 ID: 1676 Val: 0','Accuracy+9','Mag. Acc.+9',}},
-        left_ring="Regal Ring",
-        right_ring="Niqmaddu Ring",
-        back={ name="Cichol's Mantle", augments={'STR+10','Accuracy+10 Attack+10','Accuracy+10','"Dbl.Atk."+10','Damage taken-5%',}},
     }
 	
     sets.precast.WS['Judgment'] = {
@@ -414,22 +432,24 @@ function init_gear_sets()
     }
 	
 	sets.engaged.PDT = {	
+        sub="Utu Grip",
         ammo={ name="Coiste Bodhar", augments={'Path: A',}},
-        head="Hjarrandi Helm",
-        body="Hjarrandi Breast.",
+        head="Boii Mask +2",
+        body="Boii Lorica +2",
         hands={ name="Sakpata's Gauntlets", augments={'Path: A',}},
-        legs="Sakpata's Cuisses",
-        feet="Sakpata's Leggings",
-        neck={ name="Loricate Torque +1", augments={'Path: A',}},
-        waist="Kentarch Belt +1",
+        legs="Pumm. Cuisses +3",
+        feet="Pumm. Calligae +3",
+        neck={ name="War. Beads +2", augments={'Path: A',}},
+        waist={ name="Sailfi Belt +1", augments={'Path: A',}},
         left_ear={ name="Schere Earring", augments={'Path: A',}},
-        right_ear="Telos Earring",
-        left_ring="Chirich Ring",
-        right_ring="Niqmaddu Ring",
-        back={ name="Cichol's Mantle", augments={'STR+10','Accuracy+10 Attack+10','"Store TP"+5','System: 1 ID: 640 Val: 0',}},
+        right_ear={ name="Boii Earring", augments={'System: 1 ID: 1676 Val: 0','Accuracy+9','Mag. Acc.+9',}},
+        left_ring="Niqmaddu Ring",
+        right_ring="Moonlight Ring",
+        back={ name="Cichol's Mantle", augments={'STR+10','Accuracy+10 Attack+10','Accuracy+10','"Dbl.Atk."+10','Damage taken-5%',}},
     }
 		
 	sets.engaged.MDT = {
+        sub="Utu Grip",
         ammo={ name="Coiste Bodhar", augments={'Path: A',}},
         head="Boii Mask +2",
         body={ name="Sakpata's Plate", augments={'Path: A',}},
@@ -446,13 +466,13 @@ function init_gear_sets()
     }
 		
 	sets.engaged.Hybrid = {
-        --sub="Utu Grip",
+        sub="Utu Grip",
         ammo={ name="Coiste Bodhar", augments={'Path: A',}},
-        head="Sakpata's Helm",
-        body={ name="Sakpata's Plate", augments={'Path: A',}},
+        head="Boii Mask +2",
+        body="Boii Lorica +2",
         hands={ name="Sakpata's Gauntlets", augments={'Path: A',}},
-        legs="Sakpata's Cuisses",
-        feet={ name="Sakpata's Leggings", augments={'Path: A',}},
+        legs="Pumm. Cuisses +3",
+        feet="Pumm. Calligae +3",
         neck={ name="War. Beads +2", augments={'Path: A',}},
         waist={ name="Sailfi Belt +1", augments={'Path: A',}},
         left_ear={ name="Schere Earring", augments={'Path: A',}},
@@ -463,10 +483,10 @@ function init_gear_sets()
     }
 
     sets.engaged.Fencer = {
-        sub="Blurred Shield +1",
+        --sub="Utu Grip",
         ammo={ name="Coiste Bodhar", augments={'Path: A',}},
         head="Boii Mask +2",
-        body="Hjarrandi Breast.",
+        body="Boii Lorica +2",
         hands={ name="Sakpata's Gauntlets", augments={'Path: A',}},
         legs="Pumm. Cuisses +3",
         feet="Pumm. Calligae +3",
@@ -475,12 +495,12 @@ function init_gear_sets()
         left_ear={ name="Schere Earring", augments={'Path: A',}},
         right_ear={ name="Boii Earring", augments={'System: 1 ID: 1676 Val: 0','Accuracy+9','Mag. Acc.+9',}},
         left_ring="Niqmaddu Ring",
-        right_ring="Petrov Ring",
+        right_ring="Moonlight Ring",
         back={ name="Cichol's Mantle", augments={'STR+10','Accuracy+10 Attack+10','Accuracy+10','"Dbl.Atk."+10','Damage taken-5%',}},
     }
 		
 	sets.TreasureHunter = {    
-        legs={ name="Valorous Hose", augments={'Pet: VIT+1','Weapon skill damage +1%','"Treasure Hunter"+1','Mag. Acc.+15 "Mag.Atk.Bns."+15',}},
+        --legs={ name="Valorous Hose", augments={'Pet: VIT+1','Weapon skill damage +1%','"Treasure Hunter"+1','Mag. Acc.+15 "Mag.Atk.Bns."+15',}},
 	}
 	
 end
